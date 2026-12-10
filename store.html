@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PerseusAix Systems — Store</title>
+<style>
+body{margin:0;font-family:Georgia,'Times New Roman',serif;background:linear-gradient(160deg,#0b1d33,#123a4d 55%,#0b1d33);color:#f7f1e3;min-height:100vh}
+.lang{position:fixed;top:16px;right:16px;background:rgba(11,29,51,.85);border:1px solid #d4af6a;border-radius:999px;padding:6px;z-index:9}
+.lang button{border:0;background:transparent;color:#fff;font-size:17px;padding:10px 18px;border-radius:999px;cursor:pointer;min-height:48px}
+.lang button.on{background:#d4af6a;color:#0b1d33;font-weight:700}
+main{max-width:980px;margin:0 auto;padding:72px 22px 56px}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;color:#d4af6a;font-size:14px;text-align:center}
+h1{text-align:center;font-size:clamp(38px,7vw,64px);margin:12px 0 8px;font-weight:500}
+.lead{text-align:center;font-size:20px;line-height:1.55;color:#e8dfca;max-width:760px;margin:0 auto 38px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.card{background:rgba(247,241,227,.97);color:#0b1d33;border-radius:22px;padding:30px 28px;box-shadow:0 18px 50px rgba(0,0,0,.35);position:relative}
+.roman{position:absolute;top:20px;right:22px;width:52px;height:52px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f3d98b,#c49a3f);display:flex;align-items:center;justify-content:center;font-size:26px;color:#0b1d33;border:2px solid #8a6a24}
+h2{font-size:30px;margin:0 64px 10px 0;font-weight:600}
+p{font-size:18px;line-height:1.55}
+.price{font-size:22px;font-weight:700;color:#0e4d5c}
+a.btn{display:block;text-align:center;background:#0b1d33;color:#fff;text-decoration:none;font-size:19px;font-weight:700;padding:16px 20px;border-radius:999px;margin-top:14px}
+a.btn.gold{background:linear-gradient(135deg,#d4af6a,#b98a2e);color:#0b1d33}
+a.demo{display:block;text-align:center;margin-top:14px;color:#0e4d5c;font-size:17px}
+footer{text-align:center;color:#cfc4a8;margin-top:42px;font-size:15px;line-height:1.6}
+</style></head><body>
+<div class="lang"><button id="en" class="on" onclick="setLang('en')">English</button><button id="es" onclick="setLang('es')">Español</button></div>
+<main>
+<div class="eyebrow">PerseusAix Systems · Miami Beach · 33141</div>
+<h1 data-i="title">Store</h1>
+<p class="lead" data-i="lead">Generation I systems for Miami Beach businesses. Secure checkout by Stripe. Cancel anytime.</p>
+<div class="grid">
+<section class="card"><div class="roman">I</div>
+<h2 data-i="aT">Missed-Lead Rescue Bot I</h2>
+<p data-i="aD">Bilingual English/Español website assistant. Answers from your public business information, captures after-hours booking requests, and drafts review replies for your approval.</p>
+<p class="price" data-i="aP">Free 14-day pilot · $299 setup · $149/month</p>
+<a class="btn gold" href="https://buy.stripe.com/4gMfZaaIV2ctgqp6qDdnW01" data-i="aB1">Start — $299 setup</a>
+<a class="btn" href="https://buy.stripe.com/cNi14gdV7aIZca93erdnW02" data-i="aB2">Subscribe — $149/month</a>
+<a class="demo" href="demos/missed-lead-rescue-demo.html" data-i="aDemo">Try the live demo →</a>
+</section>
+<section class="card"><div class="roman">I</div>
+<h2 data-i="bT">Regulatory Watch I</h2>
+<p data-i="bD">Miami Beach Commission, ordinance, and permit-change alerts from primary sources: what changed, who it affects, deadline, and source link.</p>
+<p class="price" data-i="bP">Pilot — $99/month, first five subscribers</p>
+<a class="btn gold" href="https://buy.stripe.com/5kQeV68ANg3j8XX2andnW03" data-i="bB1">Start pilot — $99/month</a>
+<a class="demo" href="demos/regulatory-watch-demo.html" data-i="bDemo">See the sample alert →</a>
+</section>
+</div>
+<footer><span data-i="foot">PerseusAix Systems · Miami Beach, FL 33141 · Questions: perseusaix@proton.me · Secure payment by Stripe.</span></footer>
+</main>
+<script>
+const UI={en:{title:'Store',lead:'Generation I systems for Miami Beach businesses. Secure checkout by Stripe. Cancel anytime.',aT:'Missed-Lead Rescue Bot I',aD:'Bilingual English/Español website assistant. Answers from your public business information, captures after-hours booking requests, and drafts review replies for your approval.',aP:'Free 14-day pilot · $299 setup · $149/month',aB1:'Start — $299 setup',aB2:'Subscribe — $149/month',aDemo:'Try the live demo →',bT:'Regulatory Watch I',bD:'Miami Beach Commission, ordinance, and permit-change alerts from primary sources: what changed, who it affects, deadline, and source link.',bP:'Pilot — $99/month, first five subscribers',bB1:'Start pilot — $99/month',bDemo:'See the sample alert →',foot:'PerseusAix Systems · Miami Beach, FL 33141 · Questions: perseusaix@proton.me · Secure payment by Stripe.'},
+es:{title:'Tienda',lead:'Sistemas Generación I para negocios de Miami Beach. Pago seguro con Stripe. Cancele cuando quiera.',aT:'Bot de Rescate de Clientes I',aD:'Asistente web bilingüe inglés/español. Responde con la información pública de su negocio, registra solicitudes de cita fuera de horario y redacta respuestas a reseñas para su aprobación.',aP:'Prueba gratuita de 14 días · $299 instalación · $149/mes',aB1:'Empezar — $299 instalación',aB2:'Suscribirse — $149/mes',aDemo:'Pruebe la demostración →',bT:'Vigilancia Regulatoria I',bD:'Alertas de la Comisión, ordenanzas y permisos de Miami Beach desde fuentes primarias: qué cambió, a quién afecta, fecha límite y enlace a la fuente.',bP:'Piloto — $99/mes, primeros cinco suscriptores',bB1:'Empezar piloto — $99/mes',bDemo:'Vea la alerta de ejemplo →',foot:'PerseusAix Systems · Miami Beach, FL 33141 · Preguntas: perseusaix@proton.me · Pago seguro con Stripe.'}};
+function setLang(l){document.documentElement.lang=l;document.querySelectorAll('[data-i]').forEach(e=>{e.textContent=UI[l][e.dataset.i]});document.getElementById('en').classList.toggle('on',l==='en');document.getElementById('es').classList.toggle('on',l==='es')}
+</script></body></html>
