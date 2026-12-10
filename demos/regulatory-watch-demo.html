@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SAMPLE — Regulatory Watch I | PerseusAix Systems</title>
+<style>
+:root{--navy:#081a33;--navy2:#0e2a52;--teal:#2dd4d8;--coral:#ff6b5e;--gold:#f5c15c;--sand:#fdf3e3;--pink:#ffd6e7;--ink:#1d2f42}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif;font-size:18px;line-height:1.7;color:var(--ink);
+ background:linear-gradient(180deg,#fdf6e9,#eefaf8 45%,#fdf3e3)}
+.sample{background:#7f1d2d;color:#ffe4e6;text-align:center;padding:13px 16px;font-weight:700;letter-spacing:.03em;font-size:15.5px}
+.sample b{color:#fff}
+/* HEADER — deco civic lab at night, neon sign */
+header{position:relative;overflow:hidden;text-align:center;color:#fff;padding:76px 20px 88px;
+ background:linear-gradient(180deg,#050f22 0%,var(--navy) 42%,#123a63 72%,#0e5a6b 100%)}
+header::before{content:"";position:absolute;left:50%;top:-38vw;width:76vw;height:76vw;transform:translateX(-50%);border-radius:50%;
+ background:repeating-conic-gradient(from 180deg,rgba(45,212,216,.08) 0 3deg,transparent 3deg 9deg);
+ -webkit-mask:radial-gradient(circle,transparent 34%,#000 35%,#000 60%,transparent 61%);mask:radial-gradient(circle,transparent 34%,#000 35%,#000 60%,transparent 61%)}
+header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:46px;
+ background:linear-gradient(180deg,transparent,rgba(45,212,216,.22)),
+ repeating-linear-gradient(90deg,transparent 0 46px,rgba(245,193,92,.4) 46px 48px)}
+.lab{position:relative;letter-spacing:.4em;text-transform:uppercase;font-size:12px;font-weight:700;color:var(--teal);
+ text-shadow:0 0 16px rgba(45,212,216,.95)}
+h1{position:relative;margin:12px 0 4px;font-family:"Playfair Display",Didot,"Bodoni MT",Georgia,serif;font-weight:600;
+ font-size:clamp(42px,8.5vw,76px);letter-spacing:.02em;color:#fff8ec;
+ text-shadow:0 0 20px rgba(245,193,92,.75),0 0 56px rgba(255,107,94,.5)}
+.deco-line{position:relative;display:flex;align-items:center;justify-content:center;gap:14px;margin:14px auto;max-width:420px;color:var(--gold)}
+.deco-line::before,.deco-line::after{content:"";height:2px;flex:1;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.deco-line span{text-shadow:0 0 12px rgba(245,193,92,.95)}
+header p{position:relative;max-width:700px;margin:8px auto 24px;font-family:Georgia,"Times New Roman",serif;font-style:italic;
+ font-size:20px;line-height:1.65;color:#e6f4f2;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.btn{position:relative;display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:800;letter-spacing:.03em;
+ padding:14px 28px;border-radius:999px;color:#2a1408;background:linear-gradient(180deg,#ffe3a3,var(--gold));
+ box-shadow:0 0 0 2px rgba(255,255,255,.5) inset,0 10px 30px rgba(0,0,0,.4),0 0 24px rgba(245,193,92,.55);transition:transform .18s,box-shadow .18s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 0 2px rgba(255,255,255,.7) inset,0 16px 36px rgba(0,0,0,.45),0 0 34px rgba(245,193,92,.85)}
+.wrap{max-width:880px;margin:auto;padding:52px 22px 28px}
+.card{position:relative;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-radius:20px;padding:32px;margin:24px 0;
+ border:1px solid rgba(255,255,255,.95);box-shadow:0 14px 38px rgba(8,40,70,.13);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 20px 46px rgba(8,40,70,.18)}
+.card::before{content:"";position:absolute;inset:7px;border:1.5px solid rgba(245,193,92,.5);border-radius:14px;pointer-events:none}
+.card h2,.card h3{font-family:"Playfair Display",Didot,Georgia,serif;font-weight:600;color:var(--navy);margin-top:4px}
+.card p{line-height:1.75}
+.tag{display:inline-block;background:#fff3d6;border:1.5px solid var(--gold);color:#6b3f02;padding:6px 15px;border-radius:999px;font-size:14.5px;font-weight:800;letter-spacing:.06em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.grid .card{margin:0}
+a{color:#0b6e7e;font-weight:700;text-decoration-color:rgba(45,212,216,.7);text-underline-offset:3px}
+a:hover{color:var(--coral)}
+.vital{background:linear-gradient(135deg,var(--navy),var(--navy2) 60%,#0e4a5e);color:#eaf6f5}
+.vital h3{color:#ffe9b8}
+.vital small{color:#cfe8e8;font-size:16px}
+.score{font-family:"Playfair Display",Didot,Georgia,serif;font-size:64px;font-weight:700;color:#fff8ec;line-height:1;
+ text-shadow:0 0 24px rgba(245,193,92,.8)}
+.score small{font-size:26px;color:#b9d8d8}
+.bar{height:18px;background:rgba(255,255,255,.16);border:1px solid rgba(245,193,92,.55);border-radius:999px;overflow:hidden;margin:14px 0}
+.fill{height:100%;width:0;border-radius:999px;transition:width 1.1s cubic-bezier(.22,1,.36,1);
+ background:linear-gradient(90deg,var(--coral),var(--gold) 55%,var(--teal));box-shadow:0 0 18px rgba(245,193,92,.8)}
+.price{font-family:"Playfair Display",Didot,Georgia,serif;font-size:36px;font-weight:700;color:var(--navy)}
+.price small{font-family:"Avenir Next",system-ui,sans-serif;font-size:15px;color:#64818a}
+input{width:100%;padding:13px 14px;margin:7px 0;border:1.5px solid #cfe6e4;border-radius:12px;font:inherit;background:#fff;transition:border-color .15s,box-shadow .15s}
+input:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 4px rgba(45,212,216,.22)}
+.success{display:none;background:#e2fbe9;border:1.5px solid #34c759;padding:15px;border-radius:12px;font-weight:700;margin-top:12px}
+small{color:#4d6b74;font-size:15.5px}footer{text-align:center;padding:6px 18px 44px;line-height:1.6}
+@media(max-width:640px){header{padding:54px 16px 68px}.card{padding:20px}.score{font-size:52px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* Language selector — luxury pill */
+.langsel{position:fixed;top:12px;right:14px;z-index:30;display:flex;background:rgba(11,30,58,.92);backdrop-filter:blur(10px);border:1.5px solid rgba(245,193,92,.85);border-radius:999px;padding:4px;box-shadow:0 10px 30px rgba(11,30,58,.45),0 0 18px rgba(245,193,92,.35)}
+.langsel button{border:0;background:transparent;color:#ffe9b8;font:inherit;font-size:16px;font-weight:800;padding:10px 20px;border-radius:999px;cursor:pointer;min-height:48px;transition:all .18s}
+.langsel button.active{background:linear-gradient(180deg,#ffe3a3,var(--gold));color:#2a1408;box-shadow:0 4px 16px rgba(245,193,92,.6)}
+.langsel button:focus-visible{outline:3px solid var(--aqua);outline-offset:2px}
+.sample{padding-right:270px}
+@media(max-width:640px){.sample{padding:66px 16px 13px}.langsel{right:50%;transform:translateX(50%)}}
+
+.roman-badge{display:inline-flex;align-items:center;justify-content:center;width:54px;height:54px;margin:0 auto 14px;border:1px solid #d4af6a;border-radius:50%;color:#ffe9b8;background:rgba(11,29,51,.38);box-shadow:inset 0 0 0 4px rgba(212,175,106,.14),0 0 18px rgba(212,175,106,.22);font-family:Georgia,'Playfair Display',serif;font-size:28px;line-height:1;letter-spacing:.08em}
+.roman-badge::before,.roman-badge::after{content:"";width:10px;height:1px;background:#d4af6a;opacity:.75}
+.roman-badge::before{margin-right:4px}.roman-badge::after{margin-left:4px}
+.card .roman-badge{width:44px;height:44px;font-size:23px;margin:0 0 16px;color:#8a6420;background:#fff8ea}
+</style></head><body>
+<nav class="langsel" aria-label="Language / Idioma"><button id="langEn" class="active" onclick="setLang('en')" aria-pressed="true">English</button><button id="langEs" onclick="setLang('es')" aria-pressed="false">Español</button></nav>
+<div class="sample" data-i18n-html="sample">✦ <b>SAMPLE ALERT</b> — Illustrative format only. Ordinance details, dates and links below are placeholders, not real city actions. ✦</div>
+<header>
+<div class="roman-badge" aria-label="Generation I">I</div>
+<div class="lab" data-i18n="lab">🧪 PerseusAix Systems • 33141 Constitutional Audit Lab • Constitutional Pathologist I</div>
+<h1 data-i18n="h1">Regulatory Watch I</h1>
+<div class="deco-line"><span>✦</span></div>
+<p data-i18n-html="quote">“The patient is Miami Beach. We read every agenda so the fever never surprises you.”<br>— The Constitutional Pathologist I</p>
+<a class="btn" href="#subscribe" data-i18n="heroBtn" style="text-decoration:none">Subscribe to alerts</a>
+</header>
+<main class="wrap">
+<div class="card"><span class="tag" data-i18n="tag">SAMPLE • ZONING / PERMITS</span>
+<h2 id="title" data-i18n="title">Sample: Proposed change to short-term rental / permit rules</h2>
+<p id="summary" data-i18n="summary">In a live alert, this section states exactly what the City Commission is considering, in plain English, with the agenda item quoted and linked to the primary source. No spin, no buzzwords — symptom, mechanism, principle, patch.</p>
+<p><b data-i18n="sourcesT">Primary sources (placeholders in this sample):</b><br>
+<a href="#" onclick="return placeholder(event)" data-i18n="link1">[SAMPLE LINK] Commission agenda item</a> •
+<a href="#" onclick="return placeholder(event)" data-i18n="link2">[SAMPLE LINK] Draft ordinance text</a> •
+<a href="#" onclick="return placeholder(event)" data-i18n="link3">[SAMPLE LINK] Meeting video timestamp</a></p></div>
+
+<div class="grid">
+<div class="card"><h3 data-i18n="whoT">👥 Who is affected</h3><p id="who" data-i18n="who">Sample: property owners, short-term rental operators, contractors pulling permits in 33141, and HOAs updating their rules.</p></div>
+<div class="card"><h3 data-i18n="deadlineT">⏰ Deadline</h3><p id="deadline" data-i18n="deadline">Sample: public comment window and effective date would appear here, verified against the agenda — never guessed.</p></div>
+<div class="card"><h3 data-i18n="actionT">🩹 Recommended action</h3><p id="action" data-i18n="action">Sample: check whether your permit/registration is grandfathered, calendar the comment deadline, and use the Lab's ready-to-file comment template.</p></div></div>
+
+<div class="card vital"><h3 data-i18n="vitalT">🫀 Lab Vitals — Self-Governance Score</h3>
+<div class="score"><span id="scoreNum">0</span><small>/100</small></div>
+<div class="bar"><div class="fill" id="fill"></div></div>
+<p><small data-i18n="vitalD">Sample score. Live vitals track: notice quality, public comment access, fiscal transparency, patch adoption. Methodology published; corrections logged publicly.</small></p>
+<button class="btn" data-i18n="vitalBtn" onclick="animateScore()">Re-run vitals check</button></div>
+
+<div class="card" id="subscribe"><h3 data-i18n="subT">Subscribe to Regulatory Watch I by PerseusAix Systems</h3>
+<div class="price" data-i18n-html="price">$99/month pilot <small>(first 5 subscribers, then $199)</small></div>
+<p data-i18n="subD">Every Miami Beach agenda screened for zoning, permits, fees and enforcement changes affecting your business — alert before the vote, not after. Cancel anytime. Stripe; stablecoin optional.</p>
+<form id="subForm"><input required type="email" data-i18n-ph="fEmail" placeholder="Work email"><input data-i18n-ph="fBiz" placeholder="Business / firm (optional)">
+<button class="btn" type="submit" data-i18n="fSend">Request pilot invite</button></form>
+<div class="success" id="success" data-i18n="success">✅ Request captured in this demo. Live version: confirmation email + first sample alert within 24h.</div></div>
+</main>
+<footer><small data-i18n="footer">PerseusAix Systems • Regulatory Watch I • Constitutional Pathologist I. Nonpartisan. Dual-sourced. Every claim linked to a primary document; broken link = downgraded to hypothesis. This page is a format sample — no real ordinance is described.</small></footer>
+<script>
+let lang='en';
+const UI={
+en:{sample:'✦ <b>SAMPLE ALERT</b> — Illustrative format only. Ordinance details, dates and links below are placeholders, not real city actions. ✦',lab:'🧪 PerseusAix Systems • 33141 Constitutional Audit Lab • Constitutional Pathologist I',h1:'Regulatory Watch I',quote:'“The patient is Miami Beach. We read every agenda so the fever never surprises you.”<br>— The Constitutional Pathologist I',heroBtn:'Subscribe to alerts',tag:'SAMPLE • ZONING / PERMITS',title:'Sample: Proposed change to short-term rental / permit rules',summary:'In a live alert, this section states exactly what the City Commission is considering, in plain English, with the agenda item quoted and linked to the primary source. No spin, no buzzwords — symptom, mechanism, principle, patch.',sourcesT:'Primary sources (placeholders in this sample):',link1:'[SAMPLE LINK] Commission agenda item',link2:'[SAMPLE LINK] Draft ordinance text',link3:'[SAMPLE LINK] Meeting video timestamp',whoT:'👥 Who is affected',who:'Sample: property owners, short-term rental operators, contractors pulling permits in 33141, and HOAs updating their rules.',deadlineT:'⏰ Deadline',deadline:'Sample: public comment window and effective date would appear here, verified against the agenda — never guessed.',actionT:'🩹 Recommended action',action:'Sample: check whether your permit/registration is grandfathered, calendar the comment deadline, and use the Lab’s ready-to-file comment template.',vitalT:'🫀 Lab Vitals — Self-Governance Score',vitalD:'Sample score. Live vitals track: notice quality, public comment access, fiscal transparency, patch adoption. Methodology published; corrections logged publicly.',vitalBtn:'Re-run vitals check',subT:'Subscribe to Regulatory Watch I by PerseusAix Systems',price:'$99/month pilot <small>(first 5 subscribers, then $199)</small>',subD:'Every Miami Beach agenda screened for zoning, permits, fees and enforcement changes affecting your business — alert before the vote, not after. Cancel anytime. Stripe; stablecoin optional.',fEmail:'Work email',fBiz:'Business / firm (optional)',fSend:'Request pilot invite',success:'✅ Request captured in this demo. Live version: confirmation email + first sample alert within 24h.',footer:'PerseusAix Systems • Regulatory Watch I • Constitutional Pathologist I. Nonpartisan. Dual-sourced. Every claim linked to a primary document; broken link = downgraded to hypothesis. This page is a format sample — no real ordinance is described.',alertMsg:'Sample placeholder — in a live alert this links to the primary city document.'},
+es:{sample:'✦ <b>ALERTA DE EJEMPLO</b> — Solo ilustra el formato. Los detalles, fechas y enlaces son marcadores, no acciones reales de la ciudad. ✦',lab:'🧪 PerseusAix Systems • Laboratorio de Auditoría Constitucional 33141 • Patólogo Constitucional I',h1:'Vigilancia Regulatoria I',quote:'“El paciente es Miami Beach. Leemos cada agenda para que la fiebre nunca lo sorprenda.”<br>— El Patólogo Constitucional I',heroBtn:'Recibir las alertas',tag:'EJEMPLO • ZONIFICACIÓN / PERMISOS',title:'Ejemplo: Cambio propuesto a las reglas de alquiler a corto plazo y permisos',summary:'En una alerta real, esta sección explica con precisión qué considera la Comisión de la Ciudad, en lenguaje claro, con el punto de la agenda citado y enlazado a la fuente primaria. Sin propaganda ni tecnicismos: síntoma, mecanismo, principio y solución.',sourcesT:'Fuentes primarias (marcadores en este ejemplo):',link1:'[ENLACE DE EJEMPLO] Punto de la agenda de la Comisión',link2:'[ENLACE DE EJEMPLO] Texto del proyecto de ordenanza',link3:'[ENLACE DE EJEMPLO] Minuto exacto del video de la reunión',whoT:'👥 A quién afecta',who:'Ejemplo: propietarios, operadores de alquiler a corto plazo, contratistas con permisos en 33141 y asociaciones de propietarios que actualizan sus reglas.',deadlineT:'⏰ Fecha límite',deadline:'Ejemplo: aquí aparecerían el período de comentario público y la fecha de vigencia, verificados contra la agenda, nunca adivinados.',actionT:'🩹 Acción recomendada',action:'Ejemplo: verifique si su permiso o registro queda protegido por derechos adquiridos, marque la fecha límite para comentar y use la plantilla lista para presentar del Laboratorio.',vitalT:'🫀 Signos vitales del Laboratorio — Índice de autogobierno',vitalD:'Puntuación de ejemplo. En vivo, los signos vitales miden: calidad de los avisos, acceso al comentario público, transparencia fiscal y adopción de soluciones. Metodología publicada; correcciones registradas públicamente.',vitalBtn:'Repetir la revisión de signos vitales',subT:'Suscríbase a Vigilancia Regulatoria I de PerseusAix Systems',price:'Piloto de $99/mes <small>(primeros 5 suscriptores; luego $199)</small>',subD:'Revisamos cada agenda de Miami Beach en busca de cambios de zonificación, permisos, tarifas y cumplimiento que afecten su negocio: la alerta llega antes de la votación, no después. Cancele cuando quiera. Stripe; stablecoin opcional.',fEmail:'Correo laboral',fBiz:'Negocio / firma (opcional)',fSend:'Solicitar invitación al piloto',success:'✅ Solicitud registrada en esta demostración. En la versión real: correo de confirmación y primera alerta de ejemplo en 24 horas.',footer:'PerseusAix Systems • Vigilancia Regulatoria I • Patólogo Constitucional I. No partidista. Doble fuente. Cada afirmación enlaza a un documento primario; si el enlace falla, se degrada a hipótesis. Esta página es un ejemplo de formato: no describe ninguna ordenanza real.',alertMsg:'Marcador de ejemplo: en una alerta real, este enlace lleva al documento primario de la ciudad.'}};
+function setLang(l){lang=l;document.documentElement.lang=l;
+ document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.dataset.i18n;if(UI[l][k])el.textContent=UI[l][k]});
+ document.querySelectorAll('[data-i18n-html]').forEach(el=>{const k=el.dataset.i18nHtml;if(UI[l][k])el.innerHTML=UI[l][k]});
+ document.querySelectorAll('[data-i18n-ph]').forEach(el=>{const k=el.dataset.i18nPh;if(UI[l][k])el.placeholder=UI[l][k]});
+ const en=document.getElementById('langEn'),es=document.getElementById('langEs');
+ en.classList.toggle('active',l==='en');es.classList.toggle('active',l==='es');
+ en.setAttribute('aria-pressed',l==='en');es.setAttribute('aria-pressed',l==='es')}
+function placeholder(e){e.preventDefault();alert(UI[lang].alertMsg);return false}
+function animateScore(){const target=62;let n=0;const el=document.getElementById('scoreNum'),fill=document.getElementById('fill');fill.style.width='0';setTimeout(()=>fill.style.width=target+'%',50);const iv=setInterval(()=>{n+=2;if(n>=target){n=target;clearInterval(iv)}el.textContent=n},30)}
+document.getElementById('subForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('success').style.display='block'});
+animateScore();
+</script></body></html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DEMO prepared for Miami Beach Laser & Aesthetics | Missed-Lead Rescue Bot I | PerseusAix Systems</title>
+<style>
+:root{--pink:#ffd6e7;--rose:#ff7aa8;--coral:#ff6b5e;--aqua:#2dd4d8;--teal:#0e7c86;--navy:#0b1e3a;--sand:#fdf3e3;--gold:#f5c15c;--ink:#17313d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif;font-size:18px;line-height:1.65;color:var(--ink);background:linear-gradient(180deg,#fff7ec,#e8fbfa 40%,#fdf3e3)}
+.demo{background:var(--navy);color:#ffe9b8;text-align:center;padding:13px 16px;font-weight:700;letter-spacing:.03em;font-size:15.5px}
+.demo b{color:var(--gold)}
+/* HERO — golden hour over the ocean, deco sunburst */
+header{position:relative;overflow:hidden;text-align:center;color:#fff;padding:84px 20px 96px;
+ background:linear-gradient(180deg,#14264d 0%,#3d4a7a 34%,#c96f7e 62%,#f2b183 82%,#f7d9a8 100%)}
+header::before{content:"";position:absolute;left:50%;bottom:-46vw;width:92vw;height:92vw;transform:translateX(-50%);border-radius:50%;
+ background:repeating-conic-gradient(from -90deg,rgba(255,255,255,.10) 0 4deg,transparent 4deg 10deg);
+ -webkit-mask:radial-gradient(circle,transparent 30%,#000 31%,#000 62%,transparent 63%);mask:radial-gradient(circle,transparent 30%,#000 31%,#000 62%,transparent 63%)}
+header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:54px;
+ background:linear-gradient(180deg,transparent,rgba(11,30,58,.35)),
+ repeating-linear-gradient(90deg,transparent 0 46px,rgba(255,255,255,.35) 46px 48px)}
+.eyebrow{position:relative;letter-spacing:.42em;text-transform:uppercase;font-size:12px;font-weight:700;color:#ffe9b8;text-shadow:0 0 14px rgba(255,180,80,.9)}
+h1{position:relative;margin:10px 0 6px;font-family:"Playfair Display",Didot,"Bodoni MT",Georgia,serif;font-weight:600;font-size:clamp(44px,9vw,84px);letter-spacing:.02em;
+ text-shadow:0 0 22px rgba(255,122,168,.85),0 0 60px rgba(255,107,94,.55),0 3px 0 rgba(11,30,58,.35)}
+h1 .neon{color:#fff0f6}
+.deco-line{position:relative;display:flex;align-items:center;justify-content:center;gap:14px;margin:14px auto;max-width:420px;color:var(--gold)}
+.deco-line::before,.deco-line::after{content:"";height:2px;flex:1;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.deco-line span{font-size:18px;text-shadow:0 0 12px rgba(245,193,92,.95)}
+header p{position:relative;max-width:620px;margin:8px auto 30px;font-size:20px;line-height:1.55;text-shadow:0 2px 12px rgba(11,30,58,.55)}
+.btn{position:relative;display:inline-block;border:0;cursor:pointer;text-decoration:none;margin:6px;padding:15px 30px;border-radius:999px;
+ font:inherit;font-weight:800;letter-spacing:.03em;color:#2a1408;background:linear-gradient(180deg,#ffe3a3,var(--gold));
+ box-shadow:0 0 0 2px rgba(255,255,255,.55) inset,0 10px 30px rgba(255,140,80,.55),0 0 24px rgba(245,193,92,.65);transition:transform .18s,box-shadow .18s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 0 2px rgba(255,255,255,.7) inset,0 16px 36px rgba(255,140,80,.6),0 0 34px rgba(245,193,92,.9)}
+.btn.ghost{background:rgba(255,255,255,.14);color:#fff;backdrop-filter:blur(8px);box-shadow:0 0 0 1.5px rgba(255,255,255,.75) inset,0 10px 30px rgba(11,30,58,.35)}
+.wrap{max-width:1020px;margin:auto;padding:56px 22px 40px}
+h2{font-family:"Playfair Display",Didot,Georgia,serif;font-weight:600;font-size:clamp(32px,5vw,42px);color:var(--navy);margin:64px 0 8px;text-align:center}
+.sub{text-align:center;color:#3f5c66;font-size:18px;margin:0 0 30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{position:relative;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-radius:20px;padding:30px;
+ border:1px solid rgba(255,255,255,.9);box-shadow:0 14px 38px rgba(14,90,110,.14);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 22px 46px rgba(14,90,110,.2)}
+.card::before{content:"";position:absolute;inset:7px;border:1.5px solid rgba(245,193,92,.55);border-radius:14px;pointer-events:none}
+.card h3{margin:2px 0 10px;font-size:21px;color:var(--navy)}
+.icon{font-size:30px;display:block;margin-bottom:10px;filter:drop-shadow(0 4px 8px rgba(255,122,168,.45))}
+.price{font-family:"Playfair Display",Didot,Georgia,serif;font-size:32px;font-weight:700;color:var(--teal)}
+small{color:#4d6b74;font-size:15.5px}
+input,select,textarea{width:100%;padding:13px 14px;margin:7px 0;border:1.5px solid #cfe6e4;border-radius:12px;font:inherit;background:#fff;transition:border-color .15s,box-shadow .15s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--aqua);box-shadow:0 0 0 4px rgba(45,212,216,.22)}
+.strip{position:relative;text-align:center;border-radius:22px;padding:34px 24px;color:#fff;overflow:hidden;
+ background:linear-gradient(120deg,var(--navy),#14406b 55%,var(--teal));box-shadow:0 20px 50px rgba(11,30,58,.35)}
+.strip::before{content:"";position:absolute;inset:8px;border:1.5px solid rgba(245,193,92,.6);border-radius:15px;pointer-events:none}
+.strip .price{color:#ffe9b8;text-shadow:0 0 18px rgba(245,193,92,.7)}
+.strip p{max-width:560px;margin:10px auto 0;line-height:1.55;color:#dff6f5}
+.stars{color:var(--gold);font-size:22px;letter-spacing:3px;text-shadow:0 2px 8px rgba(245,193,92,.6)}
+.reply{background:linear-gradient(120deg,#fff7ec,#ffeef4);border-left:5px solid var(--rose);padding:16px;border-radius:12px;line-height:1.55}
+.success{display:none;background:#e2fbe9;border:1.5px solid #34c759;padding:16px;border-radius:12px;font-weight:700;margin-top:12px}
+footer{text-align:center;padding:10px 18px 130px}
+/* CHAT — neon deco kiosk */
+#chat{position:fixed;right:16px;bottom:16px;width:min(378px,calc(100vw - 32px));z-index:9;border-radius:22px;overflow:hidden;
+ background:rgba(255,255,255,.92);backdrop-filter:blur(14px);
+ box-shadow:0 24px 60px rgba(11,30,58,.4),0 0 0 1.5px rgba(245,193,92,.75),0 0 28px rgba(45,212,216,.35)}
+#chatHead{background:linear-gradient(110deg,var(--navy),#173f6e 55%,var(--teal));color:#fff;padding:15px 16px;font-weight:800;
+ display:flex;justify-content:space-between;align-items:center;letter-spacing:.02em}
+#chatHead .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#4ade80;margin-right:8px;box-shadow:0 0 10px #4ade80;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
+#msgs{height:300px;overflow:auto;padding:16px;display:flex;flex-direction:column;gap:9px;
+ background:linear-gradient(180deg,#fff9f0,#eafcfb)}
+.msg{padding:12px 15px;font-size:17px;border-radius:16px;max-width:88%;line-height:1.45;animation:rise .25s ease}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.bot{background:#fff;border:1px solid #d9efec;border-bottom-left-radius:5px;align-self:flex-start;box-shadow:0 4px 14px rgba(14,90,110,.1)}
+.user{background:linear-gradient(120deg,var(--coral),var(--rose));color:#fff;border-bottom-right-radius:5px;align-self:flex-end;box-shadow:0 6px 18px rgba(255,107,94,.4)}
+.quick{display:flex;flex-wrap:wrap;gap:7px;padding:10px 12px;background:#fff}
+.quick button{border:1.5px solid #a7e8e4;background:#f2fffe;color:var(--teal);border-radius:999px;padding:7px 13px;font:inherit;font-weight:700;cursor:pointer;transition:all .15s}
+.quick button:hover{background:var(--aqua);color:#06333a;box-shadow:0 4px 14px rgba(45,212,216,.5)}
+#chatForm{display:flex;border-top:1.5px solid #e3f0ee;background:#fff}
+#chatInput{border:0;margin:0;border-radius:0;flex:1;box-shadow:none!important}
+#send{background:linear-gradient(180deg,#ffe3a3,var(--gold));border:0;padding:0 20px;font:inherit;font-weight:800;cursor:pointer;color:#2a1408}
+@media(max-width:640px){#msgs{height:235px}header{padding:56px 16px 72px}.wrap{padding-top:26px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* Language selector — luxury pill */
+.langsel{position:fixed;top:12px;right:14px;z-index:30;display:flex;background:rgba(11,30,58,.92);backdrop-filter:blur(10px);border:1.5px solid rgba(245,193,92,.85);border-radius:999px;padding:4px;box-shadow:0 10px 30px rgba(11,30,58,.45),0 0 18px rgba(245,193,92,.35)}
+.langsel button{border:0;background:transparent;color:#ffe9b8;font:inherit;font-size:16px;font-weight:800;padding:10px 20px;border-radius:999px;cursor:pointer;min-height:48px;transition:all .18s}
+.langsel button.active{background:linear-gradient(180deg,#ffe3a3,var(--gold));color:#2a1408;box-shadow:0 4px 16px rgba(245,193,92,.6)}
+.langsel button:focus-visible{outline:3px solid var(--aqua);outline-offset:2px}
+.demo{padding-right:270px}
+@media(max-width:640px){.demo{padding:66px 16px 13px}.langsel{right:50%;transform:translateX(50%)}}
+
+.roman-badge{display:inline-flex;align-items:center;justify-content:center;width:54px;height:54px;margin:0 auto 14px;border:1px solid #d4af6a;border-radius:50%;color:#ffe9b8;background:rgba(11,29,51,.38);box-shadow:inset 0 0 0 4px rgba(212,175,106,.14),0 0 18px rgba(212,175,106,.22);font-family:Georgia,'Playfair Display',serif;font-size:28px;line-height:1;letter-spacing:.08em}
+.roman-badge::before,.roman-badge::after{content:"";width:10px;height:1px;background:#d4af6a;opacity:.75}
+.roman-badge::before{margin-right:4px}.roman-badge::after{margin-left:4px}
+.card .roman-badge{width:44px;height:44px;font-size:23px;margin:0 0 16px;color:#8a6420;background:#fff8ea}
+</style></head><body>
+<nav class="langsel" aria-label="Language / Idioma"><button id="langEn" class="active" onclick="setLang('en')" aria-pressed="true">English</button><button id="langEs" onclick="setLang('es')" aria-pressed="false">Español</button></nav>
+<div class="demo" data-i18n-html="demo">✦ <b>DEMO</b> — Prepared for Miami Beach Laser & Aesthetics to show the bot working. Not affiliated with or endorsed by the clinic. No data leaves this page. ✦</div>
+<header>
+<div class="roman-badge" aria-label="Generation I">I</div>
+<div class="eyebrow" data-i18n="eyebrow">Mount Sinai Medical Center • Miami Beach</div>
+<h1>Miami Beach <span class="neon">Laser &amp; Aesthetics</span></h1>
+<div class="deco-line"><span>✦</span></div>
+<p data-i18n="hero">“Look fresh, not frozen.” Botox, laser rejuvenation &amp; skin tightening — ask questions and request a consultation in English or Spanish, any hour.</p>
+<button class="btn" data-i18n="cta" onclick="openChat();ask('book')">💬 Chat / Book now</button><div style="position:relative;margin-top:14px"><a href="#book" style="color:#fff;font-weight:700;text-underline-offset:4px" data-i18n="orReq">or request an appointment below ↓</a></div>
+</header>
+<main class="wrap">
+<h2 data-i18n="services">Services</h2><p class="sub" data-i18n="servicesSub">A boutique medical spa at Mount Sinai Medical Center.</p>
+<div class="grid">
+<div class="card"><span class="icon">✨</span><h3 data-i18n="s1t">Botox</h3><p data-i18n="s1d">“Look fresh, not frozen” — natural, never overdone.</p><div class="price" data-i18n="s1p">Consultation</div><small data-i18n="s1s">$250 deposit applied to treatment</small></div>
+<div class="card"><span class="icon">🌊</span><h3>Laser Skin Rejuvenation</h3><p data-i18n="s2d">Cutera excel V+ for redness, brown spots &amp; uneven tone.</p><div class="price">Consultation</div><small data-i18n="s2s">Safe for all skin types</small></div>
+<div class="card"><span class="icon">⚡</span><h3 data-i18n="s3t">Ultherapy Skin Tightening</h3><p data-i18n="s3d">FDA-cleared, non-invasive lifting over 2–3 months.</p><div class="price" data-i18n="s3p">Consultation</div><small data-i18n="s3s">No surgery</small></div>
+<div class="card"><span class="icon">🧴</span><h3 data-i18n="s4t">Your Consultation</h3><p data-i18n="s4d">A customized plan with Michelle O’Neill’s team.</p><div class="price" data-i18n="s4p">$250 deposit</div><small data-i18n="s4s">Applied to your treatment</small></div></div>
+
+<h2 id="book" data-i18n="bookT">Request an appointment</h2><p class="sub" data-i18n="bookSub">The bot captures it instantly — even at 2 a.m.</p>
+<div class="card">
+<form id="bookForm"><input required data-i18n-ph="fName" placeholder="Your name"><input required data-i18n-ph="fContact" placeholder="Phone or email">
+<select><option data-i18n="o1">Botox consultation</option><option>Laser Skin Rejuvenation</option><option data-i18n="o3">Ultherapy skin tightening</option><option data-i18n="o4">Consultation</option></select>
+<input type="datetime-local"><textarea data-i18n-ph="fNotes" placeholder="Anything we should know?"></textarea>
+<button class="btn" type="submit" data-i18n="fSend">Send request</button></form>
+<div class="success" id="success" data-i18n="success">✅ Request captured in this demo. In the live version, the business gets it instantly by email/text — even at 2 a.m.</div></div>
+
+<h2 data-i18n="revT">Reviews, answered for you</h2><p class="sub" data-i18n="revSub">Every review gets a warm reply — drafted by AI, approved by the owner.</p>
+<div class="card"><div class="stars">★★★★★</div>
+<p data-i18n-html="revBody"><b>A recent patient</b> — “Courtney was incredibly helpful, even answering my question about Spanish. I felt totally comfortable.”</p>
+<div class="reply" data-i18n-html="revReply"><b>AI-drafted reply (owner approves before posting):</b><br>“Thank you so much! We’re glad Courtney could help in the language you prefer — we look forward to welcoming you. — Miami Beach Laser & Aesthetics (draft)”</div></div>
+
+<h2 data-i18n="costT">Missed-Lead Rescue Bot I — what this bot costs the business</h2>
+<div class="strip"><div class="price" data-i18n="costP">Free 14-day pilot → $299 setup + $149/month</div>
+<p data-i18n="costD">One recovered after-hours booking usually covers months. Cancel anytime. Payment by Stripe; stablecoin optional.</p></div>
+</main>
+<footer><small data-i18n="footer">Demo prepared by PerseusAix Systems (Missed-Lead Rescue Bot I • 33141 Constitutional Audit Lab • Constitutional Pathologist I) from the clinic’s public website. Not affiliated with or endorsed by Miami Beach Laser & Aesthetics.</small></footer>
+
+<div id="chat"><div id="chatHead"><span><span class="dot"></span><span data-i18n="chatT">💬 Clinic Assistant</span></span></div>
+<div id="msgs"></div><div class="quick">
+<button data-i18n="qHours" onclick="ask('hours')">Hours</button><button data-i18n="qPrice" onclick="ask('price')">Prices</button><button data-i18n="qBook" onclick="ask('book')">Book</button><button data-i18n="qLoc" onclick="ask('location')">Location</button></div>
+<form id="chatForm"><input id="chatInput" data-i18n-ph="chatPh" placeholder="Ask anything…" autocomplete="off"><button id="send" data-i18n="send">Send</button></form></div>
+<script>
+let lang='en';
+const T={en:{hi:"Hello! I can answer questions about Miami Beach Laser & Aesthetics and help you request a consultation — in English or Spanish.",hours:"The clinic is open Monday–Friday 9:00 AM–5:30 PM, Saturdays by appointment. You can leave a consultation request here any hour.",price:"Treatment pricing is set at consultation. A $250 deposit is required to book and is applied to your treatment.",book:"I can capture your consultation request right now — use the form above, or tell me the treatment, preferred day/time, and your name. Courtney’s team confirms appointments.",location:"We’re a boutique medical spa at Mount Sinai Medical Center, 4302 Alton Road, Suite 740, Miami Beach, FL 33140.",fallback:"Good question — in the live bot I'd answer from the business's real FAQs or capture your contact for a human callback. Try: hours, prices, book, location."},
+es:{hi:"¡Hola! Puedo responder preguntas sobre Miami Beach Laser & Aesthetics y ayudarle a solicitar una consulta, en español o inglés.",hours:"La clínica abre de lunes a viernes, 9:00 a.m.–5:30 p.m.; sábados con cita previa. Puede dejar su solicitud aquí a cualquier hora.",price:"El precio del tratamiento se define en la consulta. Se requiere un depósito de $250 para reservar, aplicado a su tratamiento.",book:"Puedo registrar su solicitud de consulta ahora: use el formulario o dígame el tratamiento, día y hora preferidos y su nombre. El equipo de Courtney confirma las citas.",location:"Somos un spa médico boutique en Mount Sinai Medical Center, 4302 Alton Road, Suite 740, Miami Beach, FL 33140.",fallback:"Buena pregunta — en la versión real respondería con las FAQs del negocio o tomaría tu contacto. Prueba: horarios, precios, cita, ubicación."}};
+
+const UI={
+en:{demo:'✦ <b>DEMO</b> — Prepared for Miami Beach Laser & Aesthetics to show the bot working. Not affiliated with or endorsed by the clinic. No data leaves this page. ✦',eyebrow:'Mount Sinai Medical Center • Miami Beach',hero:'“Look fresh, not frozen.” Botox, laser rejuvenation & skin tightening — ask questions and request a consultation in English or Spanish, any hour.',cta:'💬 Chat / Book now',orReq:'or request an appointment below ↓',services:'Services',servicesSub:'A boutique medical spa at Mount Sinai Medical Center.',s1t:'Botox & Fillers',s1d:'“Look fresh, not frozen” — natural, never overdone.',s1p:'Consultation',s1s:'$250 deposit applied to treatment',s2d:'Cutera excel V+ for redness, brown spots &amp; uneven tone.',s2s:'Safe for all skin types',s3t:'Ultherapy Skin Tightening',s3d:'FDA-cleared, non-invasive lifting over 2–3 months.',s3p:'Consultation',s3s:'No surgery',s4t:'Your Consultation',s4d:'A customized plan with Michelle O’Neill’s team.',s4p:'$250 deposit',s4s:'Applied to your treatment',bookT:'Request an appointment',bookSub:'The bot captures it instantly — even at 2 a.m.',fName:'Your name',fContact:'Phone or email',o1:'Botox consultation',o3:'Ultherapy skin tightening',o4:'Consultation',fNotes:'Anything we should know?',fSend:'Send request',success:'✅ Request captured in this demo. In the live version, the business gets it instantly by email/text — even at 2 a.m.',revT:'Reviews, answered for you',revSub:'Every review gets a warm reply — drafted by AI, approved by the owner.',revBody:'<b>A recent patient</b> — “Courtney was incredibly helpful, even answering my question about Spanish. I felt totally comfortable.”',revReply:'<b>AI-drafted reply (owner approves before posting):</b><br>“Thank you so much! We\'re glad Courtney could help in the language you prefer — we look forward to welcoming you. — Miami Beach Laser & Aesthetics (draft)”',costT:'PerseusAix Systems — Missed-Lead Rescue Bot I: what this bot costs the business',costP:'Free 14-day pilot → $299 setup + $149/month',costD:'One recovered after-hours booking usually covers months. Cancel anytime. Payment by Stripe; stablecoin optional.',footer:'Demo prepared by PerseusAix Systems (Missed-Lead Rescue Bot I • 33141 Constitutional Audit Lab • Constitutional Pathologist I) from the clinic’s public website. Not affiliated with or endorsed by Miami Beach Laser & Aesthetics.',chatT:'💬 Clinic Assistant',qHours:'Hours',qPrice:'Prices',qBook:'Book',qLoc:'Location',chatPh:'Ask anything…',send:'Send'},
+es:{demo:'✦ <b>DEMOSTRACIÓN</b> — Preparada para Miami Beach Laser & Aesthetics. Sin afiliación ni respaldo de la clínica. Ningún dato sale de esta página. ✦',eyebrow:'Mount Sinai Medical Center • Miami Beach',hero:'“Luzca fresca, nunca congelada.” Bótox, rejuvenecimiento láser y tensado de la piel: pregunte y solicite su consulta en español o inglés, a cualquier hora.',cta:'💬 Chatear / Reservar',orReq:'o solicite su cita abajo ↓',services:'Servicios',servicesSub:'Un spa médico boutique en Mount Sinai Medical Center.',s1t:'Bótox',s1d:'“Luzca fresca, nunca congelada”: natural, jamás exagerado.',s1p:'Consulta',s1s:'Depósito de $250 aplicado al tratamiento',s2d:'Cutera excel V+ para enrojecimiento, manchas y tono desigual.',s2s:'Seguro para todo tipo de piel',s3t:'Tensado Ultherapy',s3d:'Efecto lifting no invasivo, aprobado por la FDA, en 2–3 meses.',s3p:'Consulta',s3s:'Sin cirugía',s4t:'Su consulta',s4d:'Un plan personalizado con el equipo de Michelle O’Neill.',s4p:'Depósito de $250',s4s:'Aplicado a su tratamiento',bookT:'Solicite su cita',bookSub:'El asistente la registra al instante, incluso a las 2 a.m.',fName:'Su nombre',fContact:'Teléfono o correo electrónico',o1:'Consulta de bótox',o3:'Tensado Ultherapy',o4:'Consulta',fNotes:'¿Algo que debamos saber?',fSend:'Enviar solicitud',success:'✅ Solicitud registrada en esta demostración. En la versión real, el negocio la recibe al instante por correo o mensaje, incluso a las 2 a.m.',revT:'Reseñas, respondidas por usted',revSub:'Cada reseña recibe una respuesta cálida, redactada por IA y aprobada por el dueño.',revBody:'<b>Una paciente reciente</b> — “Courtney fue increíblemente servicial, incluso respondió mi pregunta sobre el español. Me sentí totalmente cómoda.”',revReply:'<b>Respuesta redactada por IA (el dueño la aprueba antes de publicarla):</b><br>“¡Muchas gracias! Nos alegra que Courtney pudiera ayudarle en el idioma que prefiere. Será un placer recibirla. — Miami Beach Laser & Aesthetics (borrador)”',costT:'PerseusAix Systems — Bot de Rescate de Clientes I: cuánto le cuesta este asistente al negocio',costP:'Prueba gratuita de 14 días → $299 de instalación + $149/mes',costD:'Una sola cita recuperada fuera de horario suele cubrir meses de servicio. Cancele cuando quiera. Pago con Stripe; stablecoin opcional.',footer:'Demostración preparada por PerseusAix Systems (Bot de Rescate de Clientes I • Laboratorio de Auditoría Constitucional 33141 • Patólogo Constitucional I) desde el sitio público de la clínica. Sin afiliación ni respaldo de Miami Beach Laser & Aesthetics.',chatT:'💬 Asistente de la clínica',qHours:'Horarios',qPrice:'Precios',qBook:'Reservar',qLoc:'Ubicación',chatPh:'Pregunte lo que desee…',send:'Enviar'}};
+function setLang(l){lang=l;document.documentElement.lang=l;
+ document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.dataset.i18n;if(UI[l][k])el.textContent=UI[l][k]});
+ document.querySelectorAll('[data-i18n-html]').forEach(el=>{const k=el.dataset.i18nHtml;if(UI[l][k])el.innerHTML=UI[l][k]});
+ document.querySelectorAll('[data-i18n-ph]').forEach(el=>{const k=el.dataset.i18nPh;if(UI[l][k])el.placeholder=UI[l][k]});
+ const en=document.getElementById('langEn'),es=document.getElementById('langEs');
+ en.classList.toggle('active',l==='en');es.classList.toggle('active',l==='es');
+ en.setAttribute('aria-pressed',l==='en');es.setAttribute('aria-pressed',l==='es');
+ add(T[l].hi,'bot')}
+function add(text,who){const d=document.createElement('div');d.className='msg '+who;d.textContent=text;document.getElementById('msgs').appendChild(d);document.getElementById('msgs').scrollTop=99999}
+function reply(key){setTimeout(()=>add(T[lang][key]||T[lang].fallback,'bot'),350)}
+function ask(q){const labels={hours:UI[lang].qHours,price:UI[lang].qPrice,book:UI[lang].qBook,location:UI[lang].qLoc};add(labels[q]||q,'user');const s=q.toLowerCase();
+ if(/hora|hour|open|close/.test(s))return reply('hours');
+ if(/precio|price|cost|cuanto|cuánto/.test(s))return reply('price');
+ if(/book|cita|appointment|reserv/.test(s))return reply('book');
+ if(/location|ubic|where|donde|dónde|address/.test(s))return reply('location');
+ if(/spanish|español|espanol/.test(s)){setLang('es');return}
+ return reply('fallback')}
+function openChat(){document.getElementById('chatInput').focus()}
+document.getElementById('chatForm').addEventListener('submit',e=>{e.preventDefault();const v=document.getElementById('chatInput').value.trim();if(v){ask(v);document.getElementById('chatInput').value=''}});
+document.getElementById('bookForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('success').style.display='block';add(T[lang].book,'bot')});
+add(T.en.hi,'bot');
+</script></body></html>

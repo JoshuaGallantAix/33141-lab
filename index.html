@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PerseusAix Systems — Miami Beach</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Playfair Display',serif;background:linear-gradient(160deg,#0b1d33,#123a4d 55%,#7a4a5e);color:#fff;min-height:100vh}
+.lang{position:fixed;top:16px;right:16px;background:rgba(11,29,51,.85);border:1px solid #d4af6a;border-radius:999px;padding:6px;z-index:9}
+.lang button{border:0;background:transparent;color:#fff;font-size:17px;padding:10px 18px;border-radius:999px;cursor:pointer;min-height:48px}
+.lang button.on{background:#d4af6a;color:#0b1d33;font-weight:700}
+main{max-width:980px;margin:0 auto;padding:96px 24px 64px;text-align:center}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;color:#7fe7dc;font-size:15px}
+h1{font-size:clamp(42px,8vw,76px);line-height:1.05;margin:18px 0}.neon{color:#ffd9a0;text-shadow:0 0 18px rgba(255,180,100,.65)}
+p.lead{font-size:20px;line-height:1.65;color:#eef6f6;max-width:720px;margin:0 auto 40px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;text-align:left}
+.card{background:rgba(255,255,255,.96);color:#10283f;border-radius:20px;padding:28px;border:1px solid #d4af6a;box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.card h2{margin:0 0 10px;font-size:26px}.card p{font-size:18px;line-height:1.6}
+a.btn{display:inline-block;background:#0b1d33;color:#fff;text-decoration:none;font-size:18px;font-weight:700;padding:14px 22px;border-radius:999px;margin-top:8px}
+a.btn:hover{background:#14505f}footer{margin-top:44px;font-size:16px;color:#cfe3e3;line-height:1.6}
+
+.roman-badge{display:inline-flex;align-items:center;justify-content:center;width:54px;height:54px;margin:0 auto 14px;border:1px solid #d4af6a;border-radius:50%;color:#ffe9b8;background:rgba(11,29,51,.38);box-shadow:inset 0 0 0 4px rgba(212,175,106,.14),0 0 18px rgba(212,175,106,.22);font-family:Georgia,'Playfair Display',serif;font-size:28px;line-height:1;letter-spacing:.08em}
+.roman-badge::before,.roman-badge::after{content:"";width:10px;height:1px;background:#d4af6a;opacity:.75}
+.roman-badge::before{margin-right:4px}.roman-badge::after{margin-left:4px}
+.card .roman-badge{width:44px;height:44px;font-size:23px;margin:0 0 16px;color:#8a6420;background:#fff8ea}
+</style></head><body>
+<div class="lang" role="group" aria-label="Language / Idioma"><button id="en" class="on" onclick="setLang('en')" aria-pressed="true">English</button><button id="es" onclick="setLang('es')" aria-pressed="false">Español</button></div>
+<main>
+<div class="roman-badge" aria-label="Generation I">I</div>
+<div class="eyebrow" data-i="eyebrow">Miami Beach • 33141</div>
+<h1>PerseusAix <span class="neon">Systems</span></h1>
+<p class="lead" data-i="lead">Generation I — elegant, bilingual systems for Miami Beach — built to rescue missed leads, watch the rules that affect your business, and audit local governance from primary sources.</p>
+<div class="cards">
+<section class="card"><div class="roman-badge" aria-label="Generation I">I</div><h2 data-i="aT">Missed-Lead Rescue Bot I</h2><p data-i="aD">A working bilingual assistant: chat, booking capture, and review replies — built for high-end local businesses. Free 14-day pilot, then $299 setup + $149/month.</p><a class="btn" href="demos/personalized/aurelia-med-spa-demo.html" data-i="aB">View personalized demo →</a><p><a href="demos/personalized/missed-lead-miami-beach-laser-demo.html" data-i="aB3">Miami Beach Laser demo</a> · <a href="demos/personalized/arts-roofing-demo.html" data-i="aB4">Art's Roofing demo</a> · <a href="demos/missed-lead-rescue-demo.html" data-i="aB2">Generic demo</a></p></section>
+<section class="card"><div class="roman-badge" aria-label="Generation I">I</div><h2 data-i="bT">Regulatory Watch I</h2><p data-i="bD">Miami Beach ordinance and permit alerts from primary sources: what changed, who it affects, deadline, and action. Pilot $99/month.</p><a class="btn" href="demos/regulatory-watch-demo.html" data-i="bB">View sample alert →</a></section>
+<section class="card"><div class="roman-badge" aria-label="Generation I">I</div><h2 data-i="cT">33141 Constitutional Audit Lab — Constitutional Pathologist I</h2><p data-i="cD">The research arm of PerseusAix Systems: diagnose how Miami Beach governance drifts from constitutional self-governance, in public and from primary sources, and publish ready-to-use patches.</p><a class="btn" href="demos/regulatory-watch-demo.html" data-i="cB">See the Lab at work →</a></section>
+</div>
+<footer data-i="foot">PerseusAix Systems • Miami Beach, FL 33141. Demos are clearly labeled and not affiliated with any business shown.</footer>
+</main>
+<script>
+const UI={en:{eyebrow:'Miami Beach • 33141',lead:'Generation I — elegant, bilingual systems for Miami Beach — built to rescue missed leads, watch the rules that affect your business, and audit local governance from primary sources.',aT:'Missed-Lead Rescue Bot I',aD:'A working bilingual assistant: chat, booking capture, and review replies — built for high-end local businesses. Free 14-day pilot, then $299 setup + $149/month.',aB:'View personalized demo →',aB3:'Miami Beach Laser demo',aB4:'Art\'s Roofing demo',aB2:'Generic demo',bT:'Regulatory Watch I',bD:'Miami Beach ordinance and permit alerts from primary sources: what changed, who it affects, deadline, and action. Pilot $99/month.',bB:'View sample alert →',cT:'33141 Constitutional Audit Lab — Constitutional Pathologist I',cD:'The research arm of PerseusAix Systems: diagnose how Miami Beach governance drifts from constitutional self-governance, in public and from primary sources, and publish ready-to-use patches.',cB:'See the Lab at work →',foot:'PerseusAix Systems • Miami Beach, FL 33141. Demos are clearly labeled and not affiliated with any business shown.'},
+es:{eyebrow:'Miami Beach • 33141',lead:'Generación I: sistemas elegantes y bilingües para Miami Beach: recuperan clientes potenciales, vigilan las reglas que afectan a su negocio y auditan el gobierno local desde fuentes primarias.',aT:'Bot de Rescate de Clientes I',aD:'Un asistente bilingüe en funcionamiento: chat, registro de citas y respuestas a reseñas, creado para negocios locales de alto nivel. Prueba gratuita de 14 días; luego $299 de instalación + $149/mes.',aB:'Ver demostración personalizada →',aB3:'Demostración Miami Beach Laser',aB4:'Demostración Art\'s Roofing',aB2:'Demostración general',bT:'Vigilancia Regulatoria I',bD:'Alertas de ordenanzas y permisos de Miami Beach desde fuentes primarias: qué cambió, a quién afecta, fecha límite y acción recomendada. Piloto: $99/mes.',bB:'Ver alerta de muestra →',cT:'Laboratorio de Auditoría Constitucional 33141 — Patólogo Constitucional I',cD:'El brazo de investigación de PerseusAix Systems: diagnosticar cómo el gobierno de Miami Beach se aleja del autogobierno constitucional, en público y desde fuentes primarias, y publicar soluciones listas para usar.',cB:'Vea el Laboratorio en acción →',foot:'PerseusAix Systems • Miami Beach, FL 33141. Las demostraciones están claramente identificadas y no tienen afiliación con ningún negocio mostrado.'}};
+function setLang(l){document.documentElement.lang=l;document.querySelectorAll('[data-i]').forEach(e=>{if(UI[l][e.dataset.i])e.textContent=UI[l][e.dataset.i]});document.getElementById('en').classList.toggle('on',l==='en');document.getElementById('es').classList.toggle('on',l==='es');document.getElementById('en').setAttribute('aria-pressed',l==='en');document.getElementById('es').setAttribute('aria-pressed',l==='es');}
+</script></body></html>

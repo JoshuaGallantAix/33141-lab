@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demo prepared for Art's Roofing &amp; Construction | Missed-Lead Rescue Bot I | PerseusAix Systems</title>
+<style>
+:root{--pink:#ffd6e7;--rose:#ff7aa8;--coral:#ff6b5e;--aqua:#2dd4d8;--teal:#0e7c86;--navy:#0b1e3a;--sand:#fdf3e3;--gold:#f5c15c;--ink:#17313d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif;font-size:18px;line-height:1.65;color:var(--ink);background:linear-gradient(180deg,#fff7ec,#e8fbfa 40%,#fdf3e3)}
+.demo{background:var(--navy);color:#ffe9b8;text-align:center;padding:13px 16px;font-weight:700;letter-spacing:.03em;font-size:15.5px}
+.demo b{color:var(--gold)}
+/* HERO — golden hour over the ocean, deco sunburst */
+header{position:relative;overflow:hidden;text-align:center;color:#fff;padding:84px 20px 96px;
+ background:linear-gradient(180deg,#14264d 0%,#3d4a7a 34%,#c96f7e 62%,#f2b183 82%,#f7d9a8 100%)}
+header::before{content:"";position:absolute;left:50%;bottom:-46vw;width:92vw;height:92vw;transform:translateX(-50%);border-radius:50%;
+ background:repeating-conic-gradient(from -90deg,rgba(255,255,255,.10) 0 4deg,transparent 4deg 10deg);
+ -webkit-mask:radial-gradient(circle,transparent 30%,#000 31%,#000 62%,transparent 63%);mask:radial-gradient(circle,transparent 30%,#000 31%,#000 62%,transparent 63%)}
+header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:54px;
+ background:linear-gradient(180deg,transparent,rgba(11,30,58,.35)),
+ repeating-linear-gradient(90deg,transparent 0 46px,rgba(255,255,255,.35) 46px 48px)}
+.eyebrow{position:relative;letter-spacing:.42em;text-transform:uppercase;font-size:12px;font-weight:700;color:#ffe9b8;text-shadow:0 0 14px rgba(255,180,80,.9)}
+h1{position:relative;margin:10px 0 6px;font-family:"Playfair Display",Didot,"Bodoni MT",Georgia,serif;font-weight:600;font-size:clamp(44px,9vw,84px);letter-spacing:.02em;
+ text-shadow:0 0 22px rgba(255,122,168,.85),0 0 60px rgba(255,107,94,.55),0 3px 0 rgba(11,30,58,.35)}
+h1 .neon{color:#fff0f6}
+.deco-line{position:relative;display:flex;align-items:center;justify-content:center;gap:14px;margin:14px auto;max-width:420px;color:var(--gold)}
+.deco-line::before,.deco-line::after{content:"";height:2px;flex:1;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.deco-line span{font-size:18px;text-shadow:0 0 12px rgba(245,193,92,.95)}
+header p{position:relative;max-width:620px;margin:8px auto 30px;font-size:20px;line-height:1.55;text-shadow:0 2px 12px rgba(11,30,58,.55)}
+.btn{position:relative;display:inline-block;border:0;cursor:pointer;text-decoration:none;margin:6px;padding:15px 30px;border-radius:999px;
+ font:inherit;font-weight:800;letter-spacing:.03em;color:#2a1408;background:linear-gradient(180deg,#ffe3a3,var(--gold));
+ box-shadow:0 0 0 2px rgba(255,255,255,.55) inset,0 10px 30px rgba(255,140,80,.55),0 0 24px rgba(245,193,92,.65);transition:transform .18s,box-shadow .18s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 0 2px rgba(255,255,255,.7) inset,0 16px 36px rgba(255,140,80,.6),0 0 34px rgba(245,193,92,.9)}
+.btn.ghost{background:rgba(255,255,255,.14);color:#fff;backdrop-filter:blur(8px);box-shadow:0 0 0 1.5px rgba(255,255,255,.75) inset,0 10px 30px rgba(11,30,58,.35)}
+.wrap{max-width:1020px;margin:auto;padding:56px 22px 40px}
+h2{font-family:"Playfair Display",Didot,Georgia,serif;font-weight:600;font-size:clamp(32px,5vw,42px);color:var(--navy);margin:64px 0 8px;text-align:center}
+.sub{text-align:center;color:#3f5c66;font-size:18px;margin:0 0 30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{position:relative;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-radius:20px;padding:30px;
+ border:1px solid rgba(255,255,255,.9);box-shadow:0 14px 38px rgba(14,90,110,.14);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 22px 46px rgba(14,90,110,.2)}
+.card::before{content:"";position:absolute;inset:7px;border:1.5px solid rgba(245,193,92,.55);border-radius:14px;pointer-events:none}
+.card h3{margin:2px 0 10px;font-size:21px;color:var(--navy)}
+.icon{font-size:30px;display:block;margin-bottom:10px;filter:drop-shadow(0 4px 8px rgba(255,122,168,.45))}
+.price{font-family:"Playfair Display",Didot,Georgia,serif;font-size:32px;font-weight:700;color:var(--teal)}
+small{color:#4d6b74;font-size:15.5px}
+input,select,textarea{width:100%;padding:13px 14px;margin:7px 0;border:1.5px solid #cfe6e4;border-radius:12px;font:inherit;background:#fff;transition:border-color .15s,box-shadow .15s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--aqua);box-shadow:0 0 0 4px rgba(45,212,216,.22)}
+.strip{position:relative;text-align:center;border-radius:22px;padding:34px 24px;color:#fff;overflow:hidden;
+ background:linear-gradient(120deg,var(--navy),#14406b 55%,var(--teal));box-shadow:0 20px 50px rgba(11,30,58,.35)}
+.strip::before{content:"";position:absolute;inset:8px;border:1.5px solid rgba(245,193,92,.6);border-radius:15px;pointer-events:none}
+.strip .price{color:#ffe9b8;text-shadow:0 0 18px rgba(245,193,92,.7)}
+.strip p{max-width:560px;margin:10px auto 0;line-height:1.55;color:#dff6f5}
+.stars{color:var(--gold);font-size:22px;letter-spacing:3px;text-shadow:0 2px 8px rgba(245,193,92,.6)}
+.reply{background:linear-gradient(120deg,#fff7ec,#ffeef4);border-left:5px solid var(--rose);padding:16px;border-radius:12px;line-height:1.55}
+.success{display:none;background:#e2fbe9;border:1.5px solid #34c759;padding:16px;border-radius:12px;font-weight:700;margin-top:12px}
+footer{text-align:center;padding:10px 18px 130px}
+/* CHAT — neon deco kiosk */
+#chat{position:fixed;right:16px;bottom:16px;width:min(378px,calc(100vw - 32px));z-index:9;border-radius:22px;overflow:hidden;
+ background:rgba(255,255,255,.92);backdrop-filter:blur(14px);
+ box-shadow:0 24px 60px rgba(11,30,58,.4),0 0 0 1.5px rgba(245,193,92,.75),0 0 28px rgba(45,212,216,.35)}
+#chatHead{background:linear-gradient(110deg,var(--navy),#173f6e 55%,var(--teal));color:#fff;padding:15px 16px;font-weight:800;
+ display:flex;justify-content:space-between;align-items:center;letter-spacing:.02em}
+#chatHead .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#4ade80;margin-right:8px;box-shadow:0 0 10px #4ade80;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
+#msgs{height:300px;overflow:auto;padding:16px;display:flex;flex-direction:column;gap:9px;
+ background:linear-gradient(180deg,#fff9f0,#eafcfb)}
+.msg{padding:12px 15px;font-size:17px;border-radius:16px;max-width:88%;line-height:1.45;animation:rise .25s ease}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.bot{background:#fff;border:1px solid #d9efec;border-bottom-left-radius:5px;align-self:flex-start;box-shadow:0 4px 14px rgba(14,90,110,.1)}
+.user{background:linear-gradient(120deg,var(--coral),var(--rose));color:#fff;border-bottom-right-radius:5px;align-self:flex-end;box-shadow:0 6px 18px rgba(255,107,94,.4)}
+.quick{display:flex;flex-wrap:wrap;gap:7px;padding:10px 12px;background:#fff}
+.quick button{border:1.5px solid #a7e8e4;background:#f2fffe;color:var(--teal);border-radius:999px;padding:7px 13px;font:inherit;font-weight:700;cursor:pointer;transition:all .15s}
+.quick button:hover{background:var(--aqua);color:#06333a;box-shadow:0 4px 14px rgba(45,212,216,.5)}
+#chatForm{display:flex;border-top:1.5px solid #e3f0ee;background:#fff}
+#chatInput{border:0;margin:0;border-radius:0;flex:1;box-shadow:none!important}
+#send{background:linear-gradient(180deg,#ffe3a3,var(--gold));border:0;padding:0 20px;font:inherit;font-weight:800;cursor:pointer;color:#2a1408}
+@media(max-width:640px){#msgs{height:235px}header{padding:56px 16px 72px}.wrap{padding-top:26px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* Language selector — luxury pill */
+.langsel{position:fixed;top:12px;right:14px;z-index:30;display:flex;background:rgba(11,30,58,.92);backdrop-filter:blur(10px);border:1.5px solid rgba(245,193,92,.85);border-radius:999px;padding:4px;box-shadow:0 10px 30px rgba(11,30,58,.45),0 0 18px rgba(245,193,92,.35)}
+.langsel button{border:0;background:transparent;color:#ffe9b8;font:inherit;font-size:16px;font-weight:800;padding:10px 20px;border-radius:999px;cursor:pointer;min-height:48px;transition:all .18s}
+.langsel button.active{background:linear-gradient(180deg,#ffe3a3,var(--gold));color:#2a1408;box-shadow:0 4px 16px rgba(245,193,92,.6)}
+.langsel button:focus-visible{outline:3px solid var(--aqua);outline-offset:2px}
+.demo{padding-right:270px}
+@media(max-width:640px){.demo{padding:66px 16px 13px}.langsel{right:50%;transform:translateX(50%)}}
+
+.roman-badge{display:inline-flex;align-items:center;justify-content:center;width:54px;height:54px;margin:0 auto 14px;border:1px solid #d4af6a;border-radius:50%;color:#ffe9b8;background:rgba(11,29,51,.38);box-shadow:inset 0 0 0 4px rgba(212,175,106,.14),0 0 18px rgba(212,175,106,.22);font-family:Georgia,'Playfair Display',serif;font-size:28px;line-height:1;letter-spacing:.08em}
+.roman-badge::before,.roman-badge::after{content:"";width:10px;height:1px;background:#d4af6a;opacity:.75}
+.roman-badge::before{margin-right:4px}.roman-badge::after{margin-left:4px}
+.card .roman-badge{width:44px;height:44px;font-size:23px;margin:0 0 16px;color:#8a6420;background:#fff8ea}
+</style></head><body>
+<nav class="langsel" aria-label="Language / Idioma"><button id="langEn" class="active" onclick="setLang('en')" aria-pressed="true">English</button><button id="langEs" onclick="setLang('es')" aria-pressed="false">Español</button></nav>
+<div class="demo" data-i18n-html="demo"></div>
+<header>
+<div class="roman-badge" aria-label="Generation I">I</div>
+<div class="eyebrow" data-i18n="eyebrow"></div>
+<h1>Art's <span class="neon">Roofing</span></h1>
+<div class="deco-line"><span>✦</span></div>
+<p data-i18n="hero"></p>
+<button class="btn" data-i18n="cta" onclick="openChat();ask('book')"></button>
+<div style="position:relative;margin-top:14px"><a href="#book" style="color:#fff;font-weight:700;text-underline-offset:4px" data-i18n="orReq"></a></div>
+</header>
+<main class="wrap">
+<h2 data-i18n="services"></h2><p class="sub" data-i18n="servicesSub"></p>
+<div class="grid">
+<div class="card"><span class="icon">🏠</span><h3 data-i18n="s1t"></h3><p data-i18n="s1d"></p><div class="price" data-i18n="s1p"></div><small data-i18n="s1s"></small></div>
+<div class="card"><span class="icon">🌧️</span><h3 data-i18n="s2t"></h3><p data-i18n="s2d"></p><div class="price" data-i18n="s2p"></div><small data-i18n="s2s"></small></div>
+<div class="card"><span class="icon">🔎</span><h3 data-i18n="s3t"></h3><p data-i18n="s3d"></p><div class="price" data-i18n="s3p"></div><small data-i18n="s3s"></small></div>
+<div class="card"><span class="icon">⭐</span><h3 data-i18n="s4t"></h3><p data-i18n="s4d"></p><div class="price">5.0 ★</div><small data-i18n="s4s"></small></div>
+</div>
+<h2 id="book" data-i18n="bookT"></h2><p class="sub" data-i18n="bookSub"></p>
+<div class="card"><form id="bookForm">
+<input required data-i18n-ph="fName" placeholder="Your name">
+<input required data-i18n-ph="fContact" placeholder="Phone or email">
+<select><option data-i18n="o1"></option><option data-i18n="o2"></option><option data-i18n="o3"></option><option data-i18n="o4"></option></select>
+<input type="datetime-local">
+<textarea data-i18n-ph="fNotes" placeholder="Anything we should know?"></textarea>
+<button class="btn" type="submit" data-i18n="fSend"></button></form>
+<div class="success" id="success" data-i18n="success"></div></div>
+<h2 data-i18n="revT"></h2><p class="sub" data-i18n="revSub"></p>
+<div class="card"><div class="stars">★★★★★</div>
+<p data-i18n-html="revBody"></p>
+<div class="reply" data-i18n-html="revReply"></div></div>
+<h2 data-i18n="costT"></h2>
+<div class="strip"><div class="price" data-i18n="costP"></div><p data-i18n="costD"></p></div>
+</main>
+<footer><small data-i18n="footer"></small></footer>
+<div id="chat"><div id="chatHead"><span><span class="dot"></span><span data-i18n="chatT"></span></span></div>
+<div id="msgs"></div><div class="quick">
+<button data-i18n="qHours" onclick="ask('hours')"></button><button data-i18n="qPrice" onclick="ask('price')"></button><button data-i18n="qBook" onclick="ask('book')"></button><button data-i18n="qLoc" onclick="ask('location')"></button></div>
+<form id="chatForm"><input id="chatInput" data-i18n-ph="chatPh" placeholder="Ask anything…" autocomplete="off"><button id="send" data-i18n="send"></button></form></div>
+<script>
+let lang='en';
+const T={
+en:{hi:"Hi! I'm a demo assistant prepared for Art's Roofing & Construction 🏠 Ask about roof repair, replacement, free inspections, or service areas — English or Spanish.",hours:"This demo chat captures inspection requests 24/7, including after a storm at midnight. The team confirms availability with you directly.",price:"Public guide ranges for Miami-Dade replacement: architectural shingle about $14,000–$26,000, standing-seam metal $30,000–$55,000, tile $35,000–$70,000+. Inspections and estimates are free, and the exact price comes after inspection.",book:"I can capture your free-inspection request right now — use the form above, or tell me repair or replacement, your city, preferred day/time, and your name.",location:"Head office: 400 University Dr, Suite 400, Coral Gables, FL 33134. Serving Miami-Dade, Broward, and Palm Beach, including Miami Beach.",fallback:"Good question — in the live bot I'd answer from the business's real FAQs or capture your contact for a callback. Try: inspection, prices, repair, service area."},
+es:{hi:"¡Hola! Soy un asistente de demostración preparado para Art's Roofing & Construction 🏠 Pregúnteme por reparaciones, reemplazo de techo, inspecciones gratis o zonas de servicio.",hours:"Este chat de demostración registra solicitudes de inspección 24/7, incluso después de una tormenta a medianoche. El equipo confirma la disponibilidad directamente con usted.",price:"Rangos públicos de referencia en Miami-Dade: tejas arquitectónicas aprox. $14,000–$26,000, metal $30,000–$55,000, teja de barro/cemento $35,000–$70,000+. La inspección y el estimado son gratis; el precio exacto se confirma tras la inspección.",book:"Puedo tomar su solicitud de inspección gratuita ahora — use el formulario arriba o dígame reparación o reemplazo, su ciudad, día/hora preferida y su nombre.",location:"Oficina principal: 400 University Dr, Suite 400, Coral Gables, FL 33134. Servicio en Miami-Dade, Broward y Palm Beach, incluido Miami Beach.",fallback:"Buena pregunta — en la versión real respondería con las preguntas frecuentes del negocio o tomaría su contacto. Prueba: inspección, precios, reparación, zona de servicio."}};
+const UI={
+en:{demo:'✦ <b>DEMO</b> — Prepared for Art\'s Roofing &amp; Construction. Not affiliated with Art\'s Roofing and not live on their site. No data leaves this page. ✦',eyebrow:'Coral Gables • Miami-Dade • Broward • Palm Beach',hero:'Tile, metal, shingle and flat roofs built for South Florida weather — free inspections, permits pulled in-house, own crews, no subcontractors. Imagine requesting an inspection at midnight after a storm and waking up scheduled.',cta:'💬 Chat / Free inspection',orReq:'or request an inspection below ↓',services:'Services',servicesSub:'From public information on the business website.',s1t:'Roof Replacement',s1d:'Tile, metal, architectural shingle and flat roof systems, built to Miami-Dade hurricane code.',s1p:'Free estimate',s1s:'Public price ranges in chat',s2t:'Roof Repair',s2d:'Leaks, slipped tiles, flashing and storm damage — targeted repairs before small problems grow.',s2p:'Free inspection',s2s:'Photos of what they find',s3t:'Permits In-House',s3d:'Permits pulled in-house and work done by their own crews — no subcontractors.',s3p:'Licensed',s3s:'Florida roofing + general contractor licenses listed publicly',s4t:'Rated by Homeowners',s4d:'Hablamos español. Free, no-pressure inspections across three counties.',s4s:'157 Google reviews, as listed on their site',bookT:'Request a free inspection',bookSub:'The bot captures it instantly — even at 2 a.m. after a storm.',fName:'Your name',fContact:'Phone or email',o1:'Roof replacement estimate',o2:'Roof repair / leak',o3:'Storm damage inspection',o4:'Free roof inspection',fNotes:'City, roof type, anything we should know?',fSend:'Send request',success:'✅ Request captured in this demo. In the live version, the business gets it instantly by email/text — even at 2 a.m.',revT:'Reviews, answered for you',revSub:'Every review gets a warm reply — drafted by AI, approved by the owner.',revBody:'<b>Sample scenario</b> — a homeowner leaves a 5-star review praising communication and a clean job site.',revReply:'<b>AI-drafted reply (owner approves before posting):</b><br>“Thank you for trusting our crew with your home. Clean site, clear communication, roof done right — that is the standard. ¡Gracias! — Team Art\'s Roofing”',costT:'PerseusAix Systems — Missed-Lead Rescue Bot I: what this bot costs the business',costP:'Free 14-day pilot → $299 setup + $149/month',costD:'One recovered inspection that becomes a roof job covers years of it. Cancel anytime. Payment by Stripe; stablecoin optional.',footer:'Demo prepared by PerseusAix Systems (Missed-Lead Rescue Bot I) for Art\'s Roofing &amp; Construction. Not affiliated; not live on their site. Public info only.',chatT:'💬 Art\'s Roofing Assistant (demo)',qHours:'After hours',qPrice:'Prices',qBook:'Inspection',qLoc:'Service area',chatPh:'Ask anything…',send:'Send'},
+es:{demo:'✦ <b>DEMOSTRACIÓN</b> — Preparada para Art\'s Roofing &amp; Construction. Sin afiliación con Art\'s Roofing y no está activa en su sitio. Ningún dato sale de esta página. ✦',eyebrow:'Coral Gables • Miami-Dade • Broward • Palm Beach',hero:'Techos de teja, metal, tejas asfálticas y planos, construidos para el clima del sur de Florida — inspecciones gratis, permisos gestionados por la empresa y cuadrillas propias, sin subcontratistas. Imagine pedir una inspección a medianoche tras una tormenta y despertar con su cita.',cta:'💬 Chatear / Inspección gratis',orReq:'o solicite su inspección abajo ↓',services:'Servicios',servicesSub:'Según información pública del sitio web del negocio.',s1t:'Reemplazo de techo',s1d:'Sistemas de teja, metal, tejas arquitectónicas y techos planos, según el código de huracanes de Miami-Dade.',s1p:'Estimado gratis',s1s:'Rangos públicos de precios en el chat',s2t:'Reparación de techo',s2d:'Filtraciones, tejas movidas, flashing y daños por tormenta — reparaciones puntuales antes de que el problema crezca.',s2p:'Inspección gratis',s2s:'Fotos de lo que encuentran',s3t:'Permisos propios',s3d:'Permisos gestionados por la empresa y trabajo con cuadrillas propias, sin subcontratistas.',s3p:'Con licencia',s3s:'Licencias de Florida publicadas en su sitio',s4t:'Valorados por propietarios',s4d:'Hablamos español. Inspecciones gratis y sin presión en tres condados.',s4s:'157 reseñas de Google, según su sitio',bookT:'Solicite una inspección gratuita',bookSub:'El asistente la registra al instante, incluso a las 2 a.m. tras una tormenta.',fName:'Su nombre',fContact:'Teléfono o correo electrónico',o1:'Estimado de reemplazo de techo',o2:'Reparación / filtración',o3:'Inspección por daño de tormenta',o4:'Inspección gratuita de techo',fNotes:'Ciudad, tipo de techo, ¿algo más?',fSend:'Enviar solicitud',success:'✅ Solicitud registrada en esta demostración. En la versión real, el negocio la recibe al instante por correo o mensaje, incluso a las 2 a.m.',revT:'Reseñas, respondidas por usted',revSub:'Cada reseña recibe una respuesta cálida, redactada por IA y aprobada por el dueño.',revBody:'<b>Escenario de ejemplo</b> — un propietario deja una reseña de 5 estrellas elogiando la comunicación y la limpieza.',revReply:'<b>Respuesta redactada por IA (el dueño la aprueba antes de publicarla):</b><br>“Gracias por confiar su hogar a nuestra cuadrilla. Sitio limpio, comunicación clara y techo bien hecho: ese es el estándar. ¡Gracias! — Equipo Art\'s Roofing”',costT:'PerseusAix Systems — Bot de Rescate de Clientes I: cuánto le cuesta este asistente al negocio',costP:'Prueba gratuita de 14 días → $299 de instalación + $149/mes',costD:'Una sola inspección recuperada que se convierte en trabajo de techo cubre años de servicio. Cancele cuando quiera. Pago con Stripe; stablecoin opcional.',footer:'Demostración preparada por PerseusAix Systems (Bot de Rescate de Clientes I) para Art\'s Roofing &amp; Construction. Sin afiliación; no está activa en su sitio. Solo información pública.',chatT:'💬 Asistente de Art\'s Roofing (demo)',qHours:'Fuera de horario',qPrice:'Precios',qBook:'Inspección',qLoc:'Zona de servicio',chatPh:'Pregunte lo que desee…',send:'Enviar'}};
+function setLang(l){lang=l;document.documentElement.lang=l;
+ document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.dataset.i18n;if(UI[l][k])el.textContent=UI[l][k]});
+ document.querySelectorAll('[data-i18n-html]').forEach(el=>{const k=el.dataset.i18nHtml;if(UI[l][k])el.innerHTML=UI[l][k]});
+ document.querySelectorAll('[data-i18n-ph]').forEach(el=>{const k=el.dataset.i18nPh;if(UI[l][k])el.placeholder=UI[l][k]});
+ const en=document.getElementById('langEn'),es=document.getElementById('langEs');
+ en.classList.toggle('active',l==='en');es.classList.toggle('active',l==='es');
+ en.setAttribute('aria-pressed',l==='en');es.setAttribute('aria-pressed',l==='es');
+ add(T[l].hi,'bot')}
+function add(text,who){const d=document.createElement('div');d.className='msg '+who;d.textContent=text;document.getElementById('msgs').appendChild(d);document.getElementById('msgs').scrollTop=99999}
+function reply(key){setTimeout(()=>add(T[lang][key]||T[lang].fallback,'bot'),350)}
+function ask(q){const labels={hours:UI[lang].qHours,price:UI[lang].qPrice,book:UI[lang].qBook,location:UI[lang].qLoc};add(labels[q]||q,'user');const s=q.toLowerCase();
+ if(/hora|hour|open|close|after|storm|tormenta/.test(s))return reply('hours');
+ if(/precio|price|cost|cuanto|cuánto/.test(s))return reply('price');
+ if(/book|cita|inspection|inspección|inspeccion|estimate|estimado|repair|reparac/.test(s))return reply('book');
+ if(/location|ubic|where|donde|dónde|address|area|zona|service/.test(s))return reply('location');
+ if(/spanish|español|espanol/.test(s)){setLang('es');return}
+ return reply('fallback')}
+function openChat(){document.getElementById('chatInput').focus()}
+document.getElementById('chatForm').addEventListener('submit',e=>{e.preventDefault();const v=document.getElementById('chatInput').value.trim();if(v){ask(v);document.getElementById('chatInput').value=''}});
+document.getElementById('bookForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('success').style.display='block';add(T[lang].book,'bot')});
+setLang('en');
+</script></body></html>
